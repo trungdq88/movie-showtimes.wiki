@@ -33,5 +33,6 @@ Session
 - show_datetime
 - movie
 - theater
+- address
 
 
