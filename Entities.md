@@ -12,6 +12,7 @@ Theater
 - address
 - map_link
 - image
+- cinema
 
 Movie
 -----
