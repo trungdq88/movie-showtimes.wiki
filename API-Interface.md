@@ -1,5 +1,5 @@
 API:
-- `/getMovies&city={city}`: return all movies which have sessions in {city}
+- `/getMovies&city={city}`: return all movies which have sessions in `{city}`
 
 
 XML Schema:
