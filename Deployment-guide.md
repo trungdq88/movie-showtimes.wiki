@@ -1,0 +1,18 @@
+URLs:
+- CI Web Client: http://jbossews-trungdq88.rhcloud.com/
+- CI Web Service: http://jbossews-trungdq88.rhcloud.com/APIServlet
+- Openshift repository (require ssh authen): ssh://54cb1bebfcf93359b800017d@jbossews-trungdq88.rhcloud.com/~/git/jbossews.git/
+
+Deploy:
+
+1. From Openshift git repository, pull code changes
+
+     `git pull github master`
+
+2. Merge conflicts if there is any
+
+3. Push code to CI
+
+     `git push openshift master`
+
+4. Check the console message to see if the build is success
