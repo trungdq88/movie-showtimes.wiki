@@ -22,7 +22,7 @@ XML Schema:
             <xs:element name="cinema" type="xs:string" use="required"/>
             <xs:element name="name" type="xs:string" use="required"/>
             <xs:element name="description" type="xs:string"/>
-            <xs:element name="city" type="xs:string"/>
+            <xs:element name="city" type="xs:string" use="required"/>
             <xs:element name="address" type="xs:string"/>
             <xs:element name="map_link" type="xs:string"/>
             <xs:element name="image" type="xs:string" use="required"/>
