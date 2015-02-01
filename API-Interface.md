@@ -5,7 +5,7 @@ API:
 XML Schema:
 
 
-    <xs:schema version="1.0" 
+   <xs:schema version="1.0" 
            xmlns:xs="http://www.w3.org/2001/XMLSchema"
            elementFormDefault="qualified"
            targetNamespace="http://www.fpt.edu.vn"
@@ -14,6 +14,12 @@ XML Schema:
     <xs:simpleType name="show-time" >
         <xs:restriction base="xs:int">
             <xs:minInclusive value="0"/>
+        </xs:restriction>
+    </xs:simpleType>
+    
+    <xs:simpleType name="youtube-url">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="(https://)?(www\.youtube\.com/watch\?v).*" />
         </xs:restriction>
     </xs:simpleType>
        
@@ -45,7 +51,7 @@ XML Schema:
             <xs:element name="name" type="xs:string" use="required"/>
             <xs:element name="description" type="xs:string"/>
             <xs:element name="poster" type="xs:string" use="required"/>
-            <xs:element name="trailer" type="xs:string"/>
+            <xs:element name="trailer" type="youtube-url"/>
             <xs:element name="show_date" type="show-time"/>
             <xs:element name="length" type="xs:string"/>
             <xs:element name="genre" type="xs:string"/>
