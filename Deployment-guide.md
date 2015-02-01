@@ -1,6 +1,6 @@
 Bookmark URLs:
 - CI Web Client: http://jbossews-trungdq88.rhcloud.com/
-- CI Web Service: http://jbossews-trungdq88.rhcloud.com/APIServlet
+- CI Web Service: http://jbossews-trungdq88.rhcloud.com/API/APIServlet
 - Openshift repository (require ssh authen): `ssh://54cb1bebfcf93359b800017d@jbossews-trungdq88.rhcloud.com/~/git/jbossews.git/`
 
 Deploy:
