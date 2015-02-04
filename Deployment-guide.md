@@ -6,6 +6,7 @@ Bookmark URLs:
 
 
 MongoDB config
+-
 Use this configuration to connect to MongoDB in CI:
 
         String host = System.getenv("OPENSHIFT_MONGODB_DB_HOST");
