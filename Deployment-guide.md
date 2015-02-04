@@ -12,11 +12,10 @@ Use this configuration to connect to MongoDB in CI:
         String host = System.getenv("OPENSHIFT_MONGODB_DB_HOST");
         String sport = System.getenv("OPENSHIFT_MONGODB_DB_PORT");
 
-Authentication:
-
-   Root User:     admin
-   Root Password: (check message)
-   Database Name: jbossews
+**Authentication:**
+- Root User:     admin
+- Root Password: (check message)
+- Database Name: jbossews
 
 
 Deploy:
