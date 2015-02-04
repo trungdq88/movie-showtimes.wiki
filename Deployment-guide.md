@@ -17,6 +17,10 @@ Use this configuration to connect to MongoDB in CI:
 - Root Password: (check message)
 - Database Name: jbossews
 
+**Management GUI:**
+- URL: https://jbossews-trungdq88.rhcloud.com/rockmongo/
+- RockMongo User: admin
+- RockMongo Password: dFhW3D78NpS4
 
 Deploy:
 -
