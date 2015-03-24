@@ -37,3 +37,19 @@ Deploy:
      `git push openshift master`
 
 4. Check the console message to see if the build is success
+
+Crawl new data:
+-
+Connect SSH to the server
+
+    rhc ssh jbossews
+
+Move to deployed directory
+
+    cd /var/lib/openshift/54cb1bebfcf93359b800017d/app-root/runtime/repo/crawler-app/target/
+
+Start the crawler
+
+    java -jar crawler-app-1.0-jar-with-dependencies.jar galaxy cgv bhd
+
+That's it.
